@@ -30,7 +30,7 @@ hbase.`<topicname>`.family | string | yes | Column family of the hbase table `<t
 
      `"topics": "TOPIC1",`
 
-     `"hbase.TOPIC1.table.name": "MEASURE_PERIOD",`
+     `"hbase.TOPIC1.table.name": "TABLE_NAME",`
 
      `"name": "APP-PHOENIX-SINK-TABLE",`
 
